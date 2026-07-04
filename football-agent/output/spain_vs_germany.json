@@ -1,0 +1,118 @@
+{
+  "team_a": "Spain",
+  "team_b": "Germany",
+  "stats_a": {
+    "team": "Spain",
+    "fifa_ranking": 7,
+    "recent_form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+    ],
+    "goals_scored_last5": 14,
+    "goals_conceded_last5": 3,
+    "key_players": [
+      "Pedri",
+      "Alvaro Morata",
+      "Unai Simon"
+    ]
+  },
+  "stats_b": {
+    "team": "Germany",
+    "fifa_ranking": 16,
+    "recent_form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "D"
+    ],
+    "goals_scored_last5": 7,
+    "goals_conceded_last5": 6,
+    "key_players": [
+      "Florian Wirtz",
+      "Kai Havertz",
+      "Manuel Neuer"
+    ]
+  },
+  "analysis_a": {
+    "team": "Spain",
+    "recent_form": [
+      "W",
+      "W",
+      "W",
+      "D",
+      "W"
+    ],
+    "form_score": 0.883,
+    "ranking_score": 0.878,
+    "attack_strength": 2.8,
+    "defence_strength": 0.7,
+    "goal_diff": 11,
+    "composite_score": 1.247,
+    "key_players": [
+      "Pedri",
+      "Alvaro Morata",
+      "Unai Simon"
+    ],
+    "fifa_ranking": 7
+  },
+  "analysis_b": {
+    "team": "Germany",
+    "recent_form": [
+      "D",
+      "W",
+      "L",
+      "W",
+      "D"
+    ],
+    "form_score": 0.533,
+    "ranking_score": 0.694,
+    "attack_strength": 1.4,
+    "defence_strength": 0.4,
+    "goal_diff": 1,
+    "composite_score": 0.741,
+    "key_players": [
+      "Florian Wirtz",
+      "Kai Havertz",
+      "Manuel Neuer"
+    ],
+    "fifa_ranking": 16
+  },
+  "comparison": {
+    "team_a": "Spain",
+    "team_b": "Germany",
+    "score_a": 1.247,
+    "score_b": 0.741,
+    "model_win_prob_a": 0.627,
+    "model_win_prob_b": 0.373,
+    "form_advantage": "Spain",
+    "attack_edge": "Spain",
+    "defence_edge": "Spain"
+  },
+  "h2h": {
+    "matches": 24,
+    "Spain_wins": 10,
+    "Germany_wins": 9,
+    "draws": 5
+  },
+  "prediction": {
+    "predicted_winner": "Spain",
+    "win_probability": {
+      "Spain": 0.75,
+      "Germany": 0.15,
+      "draw": 0.1
+    },
+    "predicted_scoreline": "2-1",
+    "confidence": "High",
+    "key_factors": [
+      "Spain's superior FIFA ranking and form",
+      "Germany's weaker defence",
+      "Spain's stronger attack"
+    ],
+    "raw_response": "{\n  \"predicted_winner\": \"Spain\",\n  \"win_probability\": {\n    \"Spain\": 0.75,\n    \"Germany\": 0.15,\n    \"draw\": 0.1\n  },\n  \"predicted_scoreline\": \"2-1\",\n  \"confidence\": \"High\",\n  \"key_factors\": [\n    \"Spain's superior FIFA ranking and form\",\n    \"Germany's weaker defence\",\n    \"Spain's stronger attack\"\n  ]\n}\n<|end|>"
+  },
+  "insight": "In a clash of the footballing titans, Spain and Germany prepare to lock horns in a Group F encounter that promises to be a thrilling spectacle. With a predicted victory for Spain at 75%, the odds heavily favour La Roja. The form charts tell an intriguing tale as Spain, with a recent run of W W W D W, exude confidence, while Germany, with D W L W D, display a mixed bag of results.\n\nSpain's superior FIFA ranking and current form are key factors in this prediction. Their offensive prowess, led by the dynamic duo of Pedri and Alvaro Morata, coupled with Unai Simon's impressive goalkeeping, make them a formidable force. Conversely, Germany's defence, despite their attacking brilliance, has shown vulnerability. This sets the stage for Spain to exploit these weaknesses, with a predicted scoreline of 2-1.\n\nGermany, however, boasts their own threats, with Florian Wirtz and Kai Havertz leading the charge. Manuel Neuer, their seasoned goalkeeper, remains a formidable figure. Yet, Spain's historical dominance in this rivalry, with 10 wins against Germany's 9, lends an air of familiarity to their upcoming triumph.\n\nIn conclusion, while Germany is a formidable opponent, Spain's superior form, offensive strength, and historical edge make them the favourites. The predicted scoreline of 2-1 seems plausible, with Spain clinching a hard-fought victory. The stage is set for a captivating match, and football fans worldwide are in for a treat."
+}
